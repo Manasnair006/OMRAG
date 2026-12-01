@@ -1,0 +1,10 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html,body,#root{height:100%}
+body{@apply bg-bg text-text font-sans antialiased;margin:0}
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.card{@apply bg-surface border border-border rounded-card;box-shadow:var(--shadow)}
+.flash{animation:flash 1.4s ease-out}
+@keyframes flash{0%{background:var(--accent-soft)}100%{background:transparent}}
+.caret::after{content:"▍";color:var(--accent);animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
