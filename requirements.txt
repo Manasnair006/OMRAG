@@ -1,0 +1,13 @@
+pymupdf
+python-docx
+pytesseract
+pillow
+sentence-transformers
+chromadb
+rank-bm25
+faster-whisper
+openai
+fastapi
+uvicorn
+python-multipart
+streamlit
